@@ -1,0 +1,6 @@
+{
+  "name": "INSU-D: Autonomous Drone Pharmacy",
+  "description": "Aerospace-grade autonomous 1-hour cold-chain medicine dispatch via SOLARIS drone fleet, featuring real-time flight telemetry radar, digital Rx wallet, and biometric cargo handover.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
